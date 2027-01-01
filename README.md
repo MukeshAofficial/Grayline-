@@ -1,5 +1,8 @@
 # Grayline
 
+<img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/3f3c4d9d-d36d-4131-b91c-eb2d9cd9031c" />
+
+
 > A browser-based 3D first-person tactical sniper game built with **Three.js**, **React 19**, and **TypeScript**—featuring projectile ballistics, crosswind drift, mil-dot optics, stealth-aware enemy AI, 5 weapons, 4 mission types, 3 combat environments, and 100% procedural 3D assets, textures, and Web Audio synthesis.
 
 [![Live Demo](https://img.shields.io/badge/Play%20Live-Vercel-d99b38?style=for-the-badge&logo=vercel&logoColor=000)](https://grayline-xi.vercel.app)
