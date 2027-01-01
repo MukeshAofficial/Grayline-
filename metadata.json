@@ -1,0 +1,6 @@
+{
+  "name": "Grayline",
+  "description": "A realistic 3D first-person tactical sniper game featuring ballistics, wind drift, smart enemy AI, and three distinct combat environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
